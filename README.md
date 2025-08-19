@@ -17,12 +17,5 @@ Perform unsupervised clustering on the **Mall Customers** dataset using **K-Mean
 ## Results
 - **Optimal clusters (K):** 5  
 - **Silhouette Score:** 0.55 (indicates good clustering quality)  
-- **Cluster Insights:**  
-  - Low income – low spenders  
-  - Low income – high spenders  
-  - Average income – average spenders  
-  - High income – low spenders  
-  - High income – high spenders  
-
 ##  Conclusion
 K-Means successfully segmented customers into **5 meaningful groups** based on income and spending habits. These insights can help businesses in **targeted marketing** and **customer relationship strategies**.
